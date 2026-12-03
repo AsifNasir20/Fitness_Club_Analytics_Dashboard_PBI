@@ -121,7 +121,7 @@ Through this project, I gained practical experience in:
 | Power BI Slicers | Interactive filtering |
 | Power BI Visuals | Business and fitness analytics |
 
-### 📬 Connect with Me
+## 📬 Connect with Me
 
 - **Email:** [asifnasir606@gmail.com](mailto:asifnasir606@gmail.com)
 - **LinkedIn:** [Connect with me](https://www.linkedin.com/in/asif-hossain-nasir?utm_source=share_via&utm_content=profile&utm_medium=member_android)
